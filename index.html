@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#173b67">
+<title>Athierah Mardhiyyah | Mobile Programming e-Portfolio</title>
+<style>
+:root{--navy:#173b67;--blue:#2867a5;--sky:#eaf3fc;--ink:#1d2a3a;--muted:#64748b;--line:#dce6f0;--white:#fff;--bg:#f6f9fd;--accent:#54a5d9}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.65}
+a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}.nav{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}.nav-inner{max-width:1120px;margin:auto;padding:12px 22px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:850;color:var(--navy);letter-spacing:-.4px}.nav-links{display:flex;gap:20px;flex-wrap:wrap}.nav-links a{font-size:.91rem;font-weight:650;color:#40536b}.hero{background:linear-gradient(125deg,#12345b,#205b91 62%,#3b8fc0);color:white;padding:84px 22px 76px}.hero-inner{max-width:1120px;margin:auto;display:grid;grid-template-columns:1.5fr .8fr;gap:45px;align-items:center}.eyebrow{text-transform:uppercase;letter-spacing:2px;font-size:.78rem;font-weight:800;color:#bfe3ff}.hero h1{font-size:clamp(2.5rem,6vw,4.5rem);line-height:1.08;letter-spacing:-2px;margin:15px 0}.hero p{max-width:650px;color:#e4f2ff;font-size:1.08rem}.hero-card{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);padding:25px;border-radius:22px;box-shadow:0 20px 50px #0b294455}.hero-card .big{font-size:3.4rem;font-weight:900;line-height:1;color:#c9eaff}.hero-card p{font-size:.95rem;margin-bottom:0}.pill{display:inline-block;border:1px solid #b8dfff;color:#e6f5ff;padding:6px 12px;border-radius:99px;font-size:.82rem;font-weight:750;margin-top:10px}
+main{max-width:1120px;margin:auto;padding:30px 22px 80px}.section{padding:52px 0 20px}.section-head{margin-bottom:24px}.kicker{color:var(--blue);font-weight:850;text-transform:uppercase;letter-spacing:1.6px;font-size:.74rem}.section h2{font-size:2rem;letter-spacing:-.7px;color:var(--navy);margin:5px 0}.lead{color:var(--muted);max-width:760px;margin:0}.profile-grid,.project-grid,.lab-grid,.skills-grid,.resource-grid{display:grid;gap:18px}.profile-grid{grid-template-columns:1.2fr .8fr}.card{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:23px;box-shadow:0 8px 24px #183b5c08}.card h3{margin:0 0 8px;color:var(--navy)}.details{display:grid;grid-template-columns:125px 1fr;gap:8px 12px;font-size:.94rem}.details span:nth-child(odd){color:var(--muted)}.sdg{background:linear-gradient(145deg,#eaf4ff,#f7fbff);border-color:#cfe3f6}.sdg-number{font-size:2.7rem;font-weight:900;color:var(--blue);line-height:1}.lab-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.project-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.video{position:relative;width:100%;aspect-ratio:16/9;background:#e7eef6;border-radius:12px;overflow:hidden;margin:14px 0}.video iframe{width:100%;height:100%;border:0}.tag{display:inline-block;background:var(--sky);color:var(--blue);padding:4px 9px;border-radius:7px;font-size:.76rem;font-weight:800;margin:0 5px 5px 0}.reflection{border-left:3px solid var(--accent);padding:9px 0 9px 13px;color:#52657a;font-size:.92rem;margin:14px 0 0}.project-card{display:flex;flex-direction:column}.project-card .video{margin-top:16px}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:auto;padding-top:17px}.btn{display:inline-block;background:var(--navy);color:#fff;padding:9px 14px;border-radius:9px;font-size:.88rem;font-weight:750}.btn.secondary{background:#eaf3fc;color:var(--navy);border:1px solid #d3e4f4}.btn:hover{filter:brightness(1.08);text-decoration:none}.feature-list{padding-left:19px;color:#52657a}.timeline{display:grid;gap:14px}.step{display:grid;grid-template-columns:110px 1fr;gap:16px;padding:16px 18px;background:#fff;border:1px solid var(--line);border-radius:14px}.step strong{color:var(--blue)}.skills-grid{grid-template-columns:repeat(4,1fr)}.skill{background:#fff;border:1px solid var(--line);padding:14px;border-radius:12px;font-weight:750;color:#38516c;text-align:center}.resource-grid{grid-template-columns:repeat(2,1fr)}footer{background:#102d4e;color:#dcecff;padding:30px 22px;text-align:center}footer p{margin:4px}.small{font-size:.86rem;color:var(--muted)}.toplink{display:inline-block;margin-top:12px;color:#c7e7ff}
+@media(max-width:760px){.hero-inner,.profile-grid,.project-grid,.lab-grid,.resource-grid{grid-template-columns:1fr}.skills-grid{grid-template-columns:repeat(2,1fr)}.nav-inner{align-items:flex-start;flex-direction:column;gap:8px}.nav-links{gap:12px}.nav-links a{font-size:.82rem}.hero{padding:58px 20px}.step{grid-template-columns:1fr;gap:3px}.details{grid-template-columns:110px 1fr}}
+</style>
+</head>
+<body>
+<header class="nav">
+ <div class="nav-inner">
+  <a class="brand" href="#home">ATHIERAH M.</a>
+  <nav class="nav-links" aria-label="Main navigation">
+   <a href="#home">Home</a><a href="#labs">Labs</a><a href="#projects">Projects</a><a href="#journey">Reflection</a><a href="#skills">Skills</a><a href="#resources">Resources</a>
+  </nav>
+ </div>
+</header>
+<section class="hero" id="home">
+ <div class="hero-inner">
+  <div>
+   <div class="eyebrow">Mobile Programming · Academic Portfolio · 2026</div>
+   <h1>Learning today.<br>Building tomorrow.</h1>
+   <p>Welcome to my Mobile Programming e-Portfolio. This portfolio documents my learning journey, practical lab activities and application projects focused on making education more organised and accessible.</p>
+   <span class="pill">SDG 4 · Quality Education</span>
+  </div>
+  <div class="hero-card">
+   <div class="big">04</div>
+   <h3>Quality Education</h3>
+   <p>Supporting inclusive and equitable quality education and lifelong learning opportunities for all.</p>
+  </div>
+ </div>
+</section>
+<main>
+<section class="section" aria-labelledby="profile-title">
+ <div class="section-head"><div class="kicker">01 · About me</div><h2 id="profile-title">Student Profile</h2><p class="lead">A little introduction and the goals behind my work in mobile application development.</p></div>
+ <div class="profile-grid">
+  <article class="card">
+   <h3>Hello, I'm Athierah.</h3>
+   <p>I am a Computer Science student specialising in Network Technology. Through this course, I aim to strengthen my skills in mobile application development, understand how applications manage data, and learn how to build useful solutions for real users.</p>
+   <p>My learning goals are to improve my Kotlin programming, create user-friendly interfaces, understand application architecture, and gain practical experience integrating databases, APIs and device features.</p>
+  </article>
+  <article class="card">
+   <h3>Academic Information</h3>
+   <div class="details">
+    <span>Name</span><strong>Athierah Mardhiyyah binti Shaharoshaha</strong>
+    <span>Matric No.</span><strong>A211116</strong>
+    <span>Programme</span><strong>3 CS-NT</strong>
+    <span>Instructor</span><strong>Dr Norizal</strong>
+    <span>Course</span><strong>Mobile Programming</strong>
+   </div>
+  </article>
+ </div>
+ <article class="card sdg" style="margin-top:18px">
+  <div class="sdg-number">SDG 4</div><h3>Quality Education</h3>
+  <p>Education creates opportunities for people to develop knowledge and skills. My projects support this goal by helping students organise assignments, plan their study activities and discover learning resources through a mobile application.</p>
+ </article>
+</section>
+
+<section class="section" id="labs">
+ <div class="section-head"><div class="kicker">02 · Practical work</div><h2>Lab Submissions</h2><p class="lead">Five practical activities that progressively developed my understanding of mobile application design and implementation.</p></div>
+ <div class="lab-grid">
+  <article class="card">
+   <span class="tag">Lab 1 · UI</span><h3>User Interface Development</h3>
+   <p class="small">Building the visual foundation of a mobile application.</p>
+   <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/nSlecnM0Ddk" title="Lab 1 UI demonstration" loading="lazy" allowfullscreen></iframe></div>
+   <p class="reflection">This lab introduced me to designing a mobile application interface and arranging UI components clearly. I learned that a consistent layout and readable content are important for creating a positive user experience.</p>
+  </article>
+  <article class="card">
+   <span class="tag">Lab 2 · Interaction</span><h3>User Interaction</h3>
+   <p class="small">Making interface components respond to user actions.</p>
+   <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/Vyp6z0HmzyU" title="Lab 2 interaction demonstration" loading="lazy" allowfullscreen></iframe></div>
+   <p class="reflection">This lab helped me understand how users interact with an application through buttons, input fields and other components. I practised connecting user actions to application behaviour and providing appropriate responses.</p>
+  </article>
+  <article class="card">
+   <span class="tag">Lab 3 · Material Design</span><h3>Material Design</h3>
+   <p class="small">Applying design principles and reusable components.</p>
+   <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/D-RzDAfNEjs" title="Lab 3 Material Design demonstration" loading="lazy" allowfullscreen></iframe></div>
+   <p class="reflection">Through this lab, I explored Material Design components and how they help create a consistent interface. I learned to pay more attention to spacing, visual hierarchy and component styling.</p>
+  </article>
+  <article class="card">
+   <span class="tag">Lab 4 · Navigation</span><h3>App Navigation</h3>
+   <p class="small">Connecting screens into a structured application flow.</p>
+   <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/bc5mTOOBabo" title="Lab 4 navigation demonstration" loading="lazy" allowfullscreen></iframe></div>
+   <p class="reflection">This lab developed my understanding of navigation between different screens. I learned how navigation makes an application easier to use and how screens should be connected in a logical flow.</p>
+  </article>
+  <article class="card">
+   <span class="tag">Lab 5 · Room</span><h3>Local Data Persistence</h3>
+   <p class="small">Working with Room database concepts.</p>
+   <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/w_gDfjjDsPs" title="Lab 5 Room demonstration" loading="lazy" allowfullscreen></iframe></div>
+   <p class="reflection">This lab introduced local data persistence using Room. I learned how structured data can be stored on a device and retrieved later, allowing application information to remain available between sessions.</p>
+  </article>
+ </div>
+</section>
+
+<section class="section" id="projects">
+ <div class="section-head"><div class="kicker">03 · Major coursework</div><h2>Project Submissions</h2><p class="lead">Both projects continue the SDG 4 theme and explore how mobile technology can support students and learning.</p></div>
+ <div class="project-grid">
+  <article class="card project-card">
+   <span class="tag">Project 1 · Jetpack Compose</span><h3>Let's Learn</h3>
+   <p><strong>Problem statement</strong></p>
+   <p>Students may find it challenging to manage academic tasks and keep track of their learning activities in one place. Let's Learn was developed as a student-focused application to support better academic organisation.</p>
+   <p><strong>Project focus</strong></p>
+   <ul class="feature-list"><li>Multi-screen mobile application</li><li>Jetpack Compose user interface</li><li>Navigation between application screens</li><li>Shared application state using ViewModel</li></ul>
+   <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/59HXwjz6qms" title="Project 1 video demonstration" loading="lazy" allowfullscreen></iframe></div>
+   <p class="reflection">This project helped me combine interface design, navigation and shared state into a working application. I gained experience organising screens and thinking about how an application can address students' everyday academic needs.</p>
+   <div class="actions"><a class="btn" href="https://github.com/a211116/a211116_project1" target="_blank" rel="noopener">View Project 1 on GitHub ↗</a></div>
+  </article>
+  <article class="card project-card">
+   <span class="tag">Project 2 · Advanced Integration</span><h3>Let's Learn</h3>
+   <p><strong>Problem statement</strong></p>
+   <p>Students need a more connected way to organise assignments, plan study activities, monitor progress and find educational materials. Project 2 extends Let's Learn with persistent data, online learning resources, cloud synchronisation and camera functionality.</p>
+   <p><strong>Key features</strong></p>
+   <ul class="feature-list"><li>Seven screens: Home, Add Assignment, Assignment Details, Study Planner, Progress, Learning Resources and Scan Study Materials</li><li>Room database for local assignment storage</li><li>Firebase Cloud Firestore for cloud assignment synchronisation</li><li>Open Library Search API for educational book discovery</li><li>Camera Activity Result API to capture study materials</li></ul>
+   <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/hrZt-xNUVOY" title="Project 2 video demonstration" loading="lazy" allowfullscreen></iframe></div>
+   <p class="reflection">Project 2 expanded my understanding beyond interface development. I worked with local persistence, cloud data operations, external API requests and camera capture, while learning how these features can work together in a student-focused application.</p>
+   <div class="actions"><a class="btn" href="https://github.com/a211116/a211116_drnorizal_project2" target="_blank" rel="noopener">View Project 2 on GitHub ↗</a></div>
+  </article>
+ </div>
+</section>
+
+<section class="section" id="journey">
+ <div class="section-head"><div class="kicker">04 · Personal development</div><h2>Reflection & Learning Journey</h2><p class="lead">My progress from learning basic interface development to integrating advanced mobile application features.</p></div>
+ <article class="card">
+  <p>My learning journey began with understanding how to create a basic mobile user interface. As I progressed through the labs, I learned to add user interactions, apply Material Design, connect screens through navigation and store data using Room. Project 1 allowed me to combine these foundations into the Let's Learn application, while Project 2 challenged me to extend it with Firebase Cloud Firestore, the Open Library API and camera functionality.</p>
+  <p>Along the way, I faced challenges in understanding application structure, connecting different components and troubleshooting errors. These experiences improved my problem-solving skills and gave me more confidence in developing Android applications. Most importantly, I learned how mobile technology can support SDG 4 by making academic organisation and access to learning resources more convenient for students.</p>
+ </article>
+ <div class="timeline" style="margin-top:18px">
+  <div class="step"><strong>Lab 1–2</strong><span>Learned to create interfaces and respond to user interactions.</span></div>
+  <div class="step"><strong>Lab 3–4</strong><span>Improved interface consistency and connected screens through navigation.</span></div>
+  <div class="step"><strong>Lab 5</strong><span>Explored local data persistence using Room.</span></div>
+  <div class="step"><strong>Project 1</strong><span>Combined UI, navigation and ViewModel state in Let's Learn.</span></div>
+  <div class="step"><strong>Project 2</strong><span>Extended the application with Room, Firebase, an external API and camera capture.</span></div>
+ </div>
+</section>
+
+<section class="section" id="skills">
+ <div class="section-head"><div class="kicker">05 · Technical abilities</div><h2>Skills & Tech Stack</h2><p class="lead">Technologies and concepts explored throughout the labs and projects.</p></div>
+ <div class="skills-grid">
+  <div class="skill">Kotlin</div><div class="skill">Android Studio</div><div class="skill">Jetpack Compose</div><div class="skill">Material Design</div><div class="skill">Navigation Compose</div><div class="skill">ViewModel</div><div class="skill">Room Database</div><div class="skill">Firebase Firestore</div><div class="skill">REST API</div><div class="skill">Open Library API</div><div class="skill">Camera Activity Result API</div><div class="skill">GitHub</div>
+ </div>
+</section>
+
+<section class="section" id="resources">
+ <div class="section-head"><div class="kicker">06 · References</div><h2>Resources & References</h2><p class="lead">Tools and learning resources related to the development of this portfolio and application projects.</p></div>
+ <div class="resource-grid">
+  <article class="card"><h3>Development Tools</h3><ul class="feature-list"><li><a href="https://developer.android.com/studio" target="_blank" rel="noopener">Android Studio</a></li><li><a href="https://kotlinlang.org/" target="_blank" rel="noopener">Kotlin</a></li><li><a href="https://developer.android.com/compose" target="_blank" rel="noopener">Jetpack Compose</a></li><li><a href="https://developer.android.com/training/data-storage/room" target="_blank" rel="noopener">Android Room</a></li><li><a href="https://firebase.google.com/docs/firestore" target="_blank" rel="noopener">Firebase Cloud Firestore</a></li></ul></article>
+  <article class="card"><h3>API & Hosting</h3><ul class="feature-list"><li><a href="https://openlibrary.org/developers/api" target="_blank" rel="noopener">Open Library Search API</a></li><li><a href="https://developer.android.com/training/camera-deprecated/photobasics" target="_blank" rel="noopener">Android Camera / Activity Result APIs</a></li><li><a href="https://github.com/" target="_blank" rel="noopener">GitHub</a></li><li><a href="https://docs.github.com/pages" target="_blank" rel="noopener">GitHub Pages</a></li></ul></article>
+ </div>
+ <article class="card" style="margin-top:18px"><h3>AI Assistance Acknowledgement</h3><p class="small">AI tools were used as learning and writing support during the preparation of this e-Portfolio, including assistance with organising content, drafting reflections and refining presentation. The project implementation and final content should be reviewed by the student for accuracy and understanding.</p></article>
+ <div class="card" style="margin-top:18px"><h3>GitHub Project Repositories</h3><p><strong>Project 1:</strong> <a href="https://github.com/a211116/a211116_project1" target="_blank" rel="noopener">github.com/a211116/a211116_project1</a></p><p><strong>Project 2:</strong> <a href="https://github.com/a211116/a211116_drnorizal_project2" target="_blank" rel="noopener">github.com/a211116/a211116_drnorizal_project2</a></p></div>
+</section>
+</main>
+<footer>
+ <p><strong>Athierah Mardhiyyah binti Shaharoshaha</strong></p>
+ <p>A211116 · 3 CS-NT · Dr Norizal</p>
+ <p>Mobile Programming e-Portfolio · 2026 · SDG 4: Quality Education</p>
+ <a class="toplink" href="#home">Back to top ↑</a>
+</footer>
+</body>
+</html>
